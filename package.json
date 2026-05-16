@@ -1,0 +1,29 @@
+{
+  "name": "iot-telemetry-gateway",
+  "version": "1.0.0",
+  "description": "High-throughput Node.js and Express API gateway for massive telemetry data ingestion from 5G IoT devices",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "express",
+    "api-gateway",
+    "telemetry",
+    "iot",
+    "5g",
+    "high-throughput",
+    "batching"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "autocannon": "^7.12.0",
+    "express": "^4.18.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
